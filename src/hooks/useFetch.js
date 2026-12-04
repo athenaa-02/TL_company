@@ -1,27 +1,26 @@
 import { supabase } from "../lib/supabaseClient";
 import { useState, useEffect } from "react";
 
-export default function useFetch(URL) {
-  const [data, setLawyers] = useState([]);
+export default function useFetch(tableName) {
+  const [data, setData] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    async function getLawyers() {
+    async function getData() {
       try {
         setLoading(true);
-        const {data, error} = await supabase.from(URL).select("*");
-        
+        const { data, error } = await supabase.from(tableName).select("*");
         if (error) throw error;
-        setLawyers(data);
+        setData(data);
       } catch (err) {
         setError(err.message);
       } finally {
         setLoading(false);
       }
     }
-    getLawyers();
-  }, []);
- return { data, loading, error };
-}
+    getData();
+  }, [tableName]);
 
+  return { data, setData, loading, error };
+}

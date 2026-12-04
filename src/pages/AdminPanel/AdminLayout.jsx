@@ -1,8 +1,8 @@
 import { NavLink, Outlet } from "react-router-dom";
 
 const links = [
-  { name: "Lawyers", to: "/admin/lawyers" },
-  { name: "Blogs", to: "/admin/blogs" },
+  { name: "ადვოკატები", to: "/admin/lawyers" },
+  { name: "ბლოგები", to: "/admin/blogs" },
 ];
 
 function AdminLayout() {
