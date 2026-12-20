@@ -16,8 +16,9 @@ function Contact() {
       />
       <Columns></Columns>
       <section
-        className=" w-full overflow-visible bg-primary-red  pb-16 pt-1 text-basic  sm:pt-1 sm:pb-24"
-        aria-label="Practice areas"
+        id="contact-details"
+        className="scroll-mt-24 w-full overflow-visible bg-primary-red  pb-16 pt-1 text-basic  sm:pt-1 sm:pb-24"
+        aria-label="Contact details"
       >
         <FreeRequestOffer></FreeRequestOffer>
       </section>

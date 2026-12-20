@@ -1,4 +1,5 @@
 import { ArrowUpRight, ShieldCheck } from "lucide-react";
+import { Link } from "react-router-dom";
 
 function TransparentBox() {
   return (
@@ -18,8 +19,8 @@ function TransparentBox() {
             business, your family, and your future.
           </p>
           <div className="mt-8 flex max-w-xl flex-col items-center gap-3 lg:flex-row lg:justify-start">
-            <a
-              href="#contact"
+            <Link
+              to="/contact#contact-details"
               className="group inline-flex w-full items-center justify-center gap-2 rounded-sm bg-accent px-6 py-3 text-sm font-semibold text-heading transition-colors duration-300 hover:bg-light-yellow lg:w-auto"
             >
               Book a consultation
@@ -28,14 +29,14 @@ function TransparentBox() {
                 className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                 aria-hidden="true"
               />
-            </a>
+            </Link>
 
-            <a
-              href="#practice-areas"
+            <Link
+              to="/practice-areas"
               className="inline-flex w-full items-center justify-center rounded-sm border border-fwhite/60 px-6 py-3 text-center text-sm font-medium text-white transition-colors duration-300 hover:border-light-yellow hover:text-light-yellow lg:w-auto"
             >
               Explore our practice areas
-            </a>
+            </Link>
           </div>
         </div>
       </div>

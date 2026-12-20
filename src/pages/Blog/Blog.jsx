@@ -4,7 +4,7 @@ import FetchBlogs from "../../components/blogs/FetchBlogs";
 function Blog() {
   return (
     <>
-      <div className="mobile_bg xs:desktop_bg pb-15  flex justify-center items-end px-2  bg-fixed min-h-180 w-full bg-cover bg-no-repeat xs:bg-cover xs:bg-top">
+      <div className="mobile_bg md:desktop_bg pb-15  flex justify-center items-end px-2  bg-fixed min-h-180 w-full bg-cover bg-no-repeat xs:bg-cover xs:bg-top">
          <div >
 
           <TransparentBox />

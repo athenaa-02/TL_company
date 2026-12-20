@@ -25,7 +25,7 @@ function PracticeHeroSection() {
               {t("practiceAreas.hero.text")}
             </p>
             <Link
-              to="/contact"
+              to="/contact#contact-details"
               className="group mt-8 inline-flex items-center justify-center gap-2 rounded-sm bg-accent px-6 py-3 text-sm font-semibold text-heading transition-colors duration-300 hover:bg-light-yellow"
             >
               {t("practiceAreas.hero.cta")}

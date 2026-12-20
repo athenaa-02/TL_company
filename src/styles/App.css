@@ -4,6 +4,17 @@
 body {
   font-family: var(--font-poppins);
 }
+
+@layer base {
+  a[href],
+  button:not(:disabled),
+  select,
+  label[for],
+  summary,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
 :root {
   --gold-gradient: linear-gradient(to right, #d4a017, #ecba56, #c6950f);
 }

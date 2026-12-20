@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const practiceAreas = [
   { name: "Administrative Law", image: "/practiceAreas/administrative.webp" },
   { name: "Contract Law", image: "/practiceAreas/contract_icon.webp" },
@@ -42,12 +44,12 @@ function PracticeAreasPaper() {
       </div>
 
       <div className=" text-center mt-11 sm:mt-18">
-        <button
-          type="button"
-          className="font-montserrat  border-accent border pb-1.5 pt-1.5 pl-4 pr-4 text-center text-sm font-medium transition-colors duration-300  hover:text-white hover:bg-accent   text-accent    hover:opacity-70 cursor-pointer"
+        <Link
+          to="/practice-areas"
+          className="inline-block font-montserrat  border-accent border pb-1.5 pt-1.5 pl-4 pr-4 text-center text-sm font-medium transition-colors duration-300  hover:text-white hover:bg-accent   text-accent    hover:opacity-70 cursor-pointer"
         >
           View More
-        </button>
+        </Link>
 
       </div>
     </div>

@@ -9,7 +9,10 @@ function LawersDetailedCard({ data, reverse = false }) {
   } = data;
 
   return (
-    <section className="bg-white px-12 py-16 sm:px-16 md:py-20">
+    <section
+      id={`lawyer-${id}`}
+      className="scroll-mt-20 bg-white px-12 py-16 sm:px-16 md:py-20"
+    >
       <article
         className={`mx-auto flex w-full max-w-[1020px] flex-col gap-8 md:flex-row md:items-center md:gap-12 lg:gap-16 ${reverse ? "md:flex-row-reverse" : "md:flex-row"}`}
       >
