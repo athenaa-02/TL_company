@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "../navbar/Navigation";
 
+
 function Header() {
   const [isVisible, setIsVisible] = useState(true);
   const lastScrollY = useRef(0);

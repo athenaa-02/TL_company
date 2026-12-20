@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "home": "მთავარი",
+    "about": "ჩვენს შესახებ",
+    "practiceAreas": "პრაქტიკის სფეროები",
+    "blog": "ბლოგი",
+    "contact": "კონტაქტი",
+    "menu": "მენიუ"
+  },
+  "header": {
+    "legalCouncel": "იურიდიული კონსულტაცია",
+    "startConversation": "დაგვიკავშირდით"
+  },
+  "common": {
+    "viewMore": "ვრცლად"
+  }
+}

@@ -3,17 +3,20 @@ import { createPortal } from "react-dom";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import IconButton from "../common/IconButton";
+import { useTranslation } from "react-i18next";
+import LanguageSwitcher from "../../i18n/LanguageSwitcher";
 
 function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
+  const { t } = useTranslation();
 
   const navLinks = [
-    { name: "Home", href: "/" },
-    { name: "About us", href: "/about" },
-    { name: "Practice Areas", href: "/practice-areas" },
-    { name: "Blog", href: "/blog" },
-    { name: "Contact", href: "/contact" },
+    { name: t("nav.home"), href: "/" },
+    { name: t("nav.about"), href: "/about" },
+    { name: t("nav.practiceAreas"), href: "/practice-areas" },
+    { name: t("nav.blog"), href: "/blog" },
+    { name: t("nav.contact"), href: "/contact" },
   ];
 
   useEffect(() => {
@@ -26,7 +29,7 @@ function Navigation() {
   return (
     <>
       <nav>
-        {/* desktop navigation stays exactly as-is */}
+  
         <div className="hidden items-center gap-1 rounded-sm border border-fwhite/10 bg-primary-red/50 p-1 md:flex">
           {navLinks.map((link) => (
             <Link
@@ -41,6 +44,7 @@ function Navigation() {
               {link.name}
             </Link>
           ))}
+          <LanguageSwitcher></LanguageSwitcher>
         </div>
 
         <IconButton

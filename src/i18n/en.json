@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "practiceAreas": "Practice Areas",
+    "blog": "Blog",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "header": {
+    "legalCounsel": "Legal counsel",
+    "startConversation": "Start a conversation"
+  },
+  "common": {
+    "viewMore": "View More"
+  }
+}
