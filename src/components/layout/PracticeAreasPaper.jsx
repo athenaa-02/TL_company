@@ -1,9 +1,9 @@
 const practiceAreas = [
   { name: "Administrative Law", image: "/practiceAreas/administrative.webp" },
-  { name: "Contract Law", image: "/practiceAreas/contract.webp" },
-  { name: "Family Law", image: "/practiceAreas/familylaw.png" },
-  { name: "Financial Law", image: "/practiceAreas/financial.png" },
-  { name: "Land Law", image: "/practiceAreas/landlaw.png" },
+  { name: "Contract Law", image: "/practiceAreas/contract_icon.webp" },
+  { name: "Family Law", image: "/practiceAreas/familylaw_icon.webp" },
+  { name: "Financial Law", image: "/practiceAreas/financial_icon.webp" },
+  { name: "Land Law", image: "/practiceAreas/landlaw_icon.webp" },
   { name: "Wills and Estates", image: "/practiceAreas/will.webp" },
 ];
 
@@ -28,6 +28,9 @@ function PracticeAreasPaper() {
               <img
                 src={area.image}
                 alt=""
+                width="400"
+                height="400"
+                loading="lazy"
                 className="h-full w-full object-contain "
               />
             </div>

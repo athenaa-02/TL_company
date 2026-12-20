@@ -35,14 +35,18 @@ function BlurrBox() {
         <div className="mt-7 flex justify-around  border-t border-fwhite/20 pt-6">
           <img
             className="h-26 w-26 rounded-full"
-            src="homepage/giorgi.webp"
+            src="/homepage/giorgi_avatar.webp"
             alt=""
+            width="320"
+            height="320"
           />
 
           <img
             className=" h-26 w-26 rounded-full"
-            src="homepage/keti.webp"
+            src="/homepage/keti_avatar.webp"
             alt=""
+            width="320"
+            height="320"
           />
         </div>
         <div className="mt-7 flex items-start gap-3 border-t border-fwhite/20 pt-5 text-sm leading-6 text-fwhite/80">

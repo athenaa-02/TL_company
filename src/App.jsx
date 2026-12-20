@@ -7,6 +7,7 @@ import Footer from "./components/layout/Footer.jsx";
 import Header from "./components/layout/Header.jsx";
 import Contact from "./pages/Contact/Contact.jsx";
 import PracticeAreas from "./pages/PracticeAreas/PracticeAreas.jsx";
+import ScrollManager from "./components/common/ScrollManager.jsx";
 import SocialRail from "./components/common/SocialRail.jsx";
 import AdminLayout from "./pages/AdminPanel/AdminLayout.jsx";
 import AdminLogin from "./pages/AdminPanel/AdminLogin.jsx";
@@ -32,6 +33,7 @@ function PublicLayout() {
 function App() {
   return (
     <>
+      <ScrollManager />
       <Routes>
         <Route element={<PublicLayout />}>
           <Route path="/" element={<Home />}></Route>

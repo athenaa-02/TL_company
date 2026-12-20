@@ -41,7 +41,7 @@ function LawersDetailedCard({ data, reverse = false }) {
         <div className="order-1 mx-auto aspect-[3/4] md:self-start w-full max-w-[460px] overflow-hidden md:order-2 md:mx-0 md:w-[44%] md:flex-none">
           <img
             src={photo_url}
-            alt="Giorgi Bjhalava"
+            alt={full_name}
             className="h-full w-full object-cover "
             loading="lazy"
           />

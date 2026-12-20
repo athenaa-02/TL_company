@@ -7,7 +7,7 @@ import Map from "../../components/map/Map";
 function Contact() {
   return (
     <>
-      <div className="mobile_bg xs:desktop_bg bg-fixed min-h-180 flex w-full justify-center bg-cover bg-no-repeat xs:bg-cover xs:bg-top">
+      <div className="mobile_bg md:desktop_bg bg-fixed min-h-180 flex w-full justify-center bg-cover bg-no-repeat xs:bg-cover xs:bg-top">
         <HeroSection></HeroSection>
       </div>
       <PinkSection

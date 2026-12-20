@@ -13,5 +13,43 @@
   },
   "common": {
     "viewMore": "View More"
+  },
+  "practiceAreas": {
+    "hero": {
+      "eyebrow": "TL Company · Legal counsel",
+      "title": "Practice Areas",
+      "text": "Practical, thoughtful legal guidance for the moments that shape your business, your family, and your future.",
+      "cta": "Book a consultation"
+    },
+    "finder": {
+      "title": "What can we help you with?",
+      "text": "Choose the topic closest to your situation to see how we can help."
+    },
+    "items": {
+      "administrative": {
+        "name": "Administrative Law",
+        "hint": "Public authorities, decisions, appeals"
+      },
+      "contract": {
+        "name": "Contract Law",
+        "hint": "Drafting, reviewing, contract disputes"
+      },
+      "family": {
+        "name": "Family Law",
+        "hint": "Divorce, separation, parenting"
+      },
+      "financial": {
+        "name": "Financial Law",
+        "hint": "Financing, obligations, disputes"
+      },
+      "land": {
+        "name": "Land Law",
+        "hint": "Ownership, leases, registration"
+      },
+      "wills": {
+        "name": "Wills and Estates",
+        "hint": "Wills, inheritance, estate planning"
+      }
+    }
   }
 }

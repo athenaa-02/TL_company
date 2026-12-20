@@ -1,0 +1,10 @@
+/* Bundled with the site; each file downloads only when its letters and weight are used */
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/poppins/700.css";
+@import "@fontsource/volkhov/400.css";
+@import "@fontsource/volkhov/700.css";
+@import "@fontsource-variable/montserrat";
+@import "@fontsource-variable/noto-serif-georgian";
+@import "@fontsource-variable/noto-sans-georgian";

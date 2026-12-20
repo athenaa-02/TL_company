@@ -20,6 +20,7 @@ function LawyersGeneral() {
                   src={lawyer.photo_url}
                   className="w-full h-full object-cover"
                   alt={lawyer.full_name}
+                  loading="lazy"
                 />
               </div>
               <h3 className="font-bold text-accent text-2xl text-center">

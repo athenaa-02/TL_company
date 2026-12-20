@@ -10,7 +10,7 @@ function About() {
     <>
       <div className="relative overflow-visible">
         <AboutTl />
-        <div className="relative z-0 -mt-10 h-150 bg-[url(/win-win/chess.webp)] bg-fixed bg-center bg-no-repeat sm:h-220" />
+        <div className="relative z-0 -mt-10 h-150 bg-[url(/win-win/chess_mobile.webp)] md:bg-[url(/win-win/chess.webp)] bg-cover bg-fixed bg-center bg-no-repeat sm:h-220" />
         <div className="mx-auto flex max-w-[1650px] md:justify-end md:pr-40">
           <AboutTlBox />
         </div>

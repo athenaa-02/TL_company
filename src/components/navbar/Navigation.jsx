@@ -30,12 +30,12 @@ function Navigation() {
     <>
       <nav>
   
-        <div className="hidden items-center gap-1 rounded-sm border border-fwhite/10 bg-primary-red/50 p-1 md:flex">
+        <div className="hidden items-center gap-1 rounded-sm border border-fwhite/10 bg-primary-red/50 p-1 pr-3 lg:flex">
           {navLinks.map((link) => (
             <Link
               to={link.href}
               key={link.name}
-              className={`min-w-fit rounded-sm px-3 py-2 text-xs font-medium transition-colors duration-500 lg:px-4 ${
+              className={`min-w-fit rounded-sm px-3 py-2 text-xs font-medium transition-colors duration-500 xl:px-4 ${
                 location.pathname === link.href
                   ? "bg-accent text-heading"
                   : "text-fwhite hover:bg-primary-red/70 hover:text-basic"
@@ -60,14 +60,14 @@ function Navigation() {
         <>
           <div
             onClick={() => setIsOpen(false)}
-            className={`fixed inset-0 h-screen bg-black/80 backdrop-blur-sm transition-opacity duration-500 md:hidden z-60 ${
+            className={`fixed inset-0 h-screen bg-black/80 backdrop-blur-sm transition-opacity duration-500 lg:hidden z-60 ${
               isOpen
                 ? "pointer-events-auto opacity-100"
                 : "pointer-events-none opacity-0"
             }`}
           />
           <div
-            className={`fixed right-0 top-0 h-screen xs:w-[min(60%)] sm:w-[min(50%)] w-[min(70%)]  border-l border-light-yellow/20 bg-heading/95 p-5 shadow-2xl backdrop-blur-md transition-transform duration-800 md:hidden z-[70] ${
+            className={`fixed right-0 top-0 h-screen xs:w-[min(60%)] sm:w-[min(50%)] w-[min(70%)]  border-l border-light-yellow/20 bg-heading/95 p-5 shadow-2xl backdrop-blur-md transition-transform duration-800 lg:hidden z-[70] ${
               isOpen ? "translate-x-0" : "translate-x-full"
             }`}
           >
@@ -97,6 +97,9 @@ function Navigation() {
                   {link.name}
                 </Link>
               ))}
+              <div className="px-4 pt-4">
+                <LanguageSwitcher />
+              </div>
             </div>
           </div>
         </>,

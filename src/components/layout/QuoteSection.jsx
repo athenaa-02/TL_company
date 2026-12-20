@@ -25,8 +25,7 @@ function TestimonialSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative flex bg-position-[10%] min-h-130 items-center justify-center overflow-hidden bg-cover bg-fixed bg-secondary-red px-6 py-20 sm:min-h-140 sm:px-10"
-      style={{ backgroundImage: "url('/homepage/office.webp')" }}
+      className="relative flex bg-[url(/homepage/office_mobile.webp)] md:bg-[url(/homepage/office.webp)] bg-center md:bg-position-[10%] min-h-130 items-center justify-center overflow-hidden bg-cover bg-fixed bg-secondary-red px-6 py-20 sm:min-h-140 sm:px-10"
       aria-label="Testimonial"
     >
       <blockquote

@@ -15,7 +15,10 @@ function Footer() {
         <div>
           <Link to="/" className="inline-flex items-center gap-3">
             <img
-              src="/homepage/tl_small_logo.webp"
+              src="/homepage/tl_small_logo_sm.webp"
+              width="144"
+              height="129"
+              loading="lazy"
               className="h-11 w-11 object-contain"
               alt="TL Company logo"
             />

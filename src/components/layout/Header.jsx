@@ -48,7 +48,9 @@ function Header() {
         <div className="flex h-full w-full items-center justify-between border-b border-fwhite/15 bg-heading/95 px-5 shadow-2xl backdrop-blur-md sm:px-8 lg:px-12">
           <Link to="/" className="group flex items-center gap-3">
             <img
-              src="homepage/tl_small_logo.webp"
+              src="/homepage/tl_small_logo_sm.webp"
+              width="144"
+              height="129"
               className="h-10 w-10 object-contain transition-transform duration-300 group-hover:scale-105 sm:h-11 sm:w-11"
               alt="tl company logo"
             />
@@ -65,7 +67,7 @@ function Header() {
             <Navigation />
             <Link
               to="/contact"
-              className="hidden items-center gap-2 border-l border-fwhite/20 pl-5 text-xs font-semibold uppercase tracking-[0.16em] text-light-yellow transition-colors duration-300 hover:text-basic lg:flex"
+              className="hidden items-center gap-2 border-l border-fwhite/20 pl-5 text-xs font-semibold uppercase tracking-[0.16em] text-light-yellow transition-colors duration-300 hover:text-basic xl:flex"
             >
               Start a conversation
               <span aria-hidden="true" className="text-base leading-none">
