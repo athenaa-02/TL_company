@@ -1,27 +1,23 @@
-import Header from "../../components/layout/Header";
-import HeroSection from "../../components/layout/HeroSection";
-import PinkSection from "../../components/common/PinkSection";
+import HomeHero from "../../components/home/HomeHero";
 import PracticalAreasGeneral from "../../components/layout/PracticalAreasGeneral";
+import HowItWorks from "../../components/home/HowItWorks";
+import WhyUs from "../../components/home/WhyUs";
 import LawyersGeneral from "../../components/lawyers/LawyersGeneral";
-import MapSection from "../../components/common/MapSection";
-import TestimonialSection from "../../components/layout/QuoteSection";
+import CommonQuestions from "../../components/home/CommonQuestions";
+import LatestArticles from "../../components/home/LatestArticles";
+import FinalCta from "../../components/home/FinalCta";
 
 function Home() {
   return (
     <>
-      <div className="h-24 relative"></div>
-    
-        <div className="mobile_bg md:desktop_bg bg-fixed min-h-180 flex w-full justify-center bg-cover bg-no-repeat xs:bg-cover xs:bg-top">
-          <HeroSection></HeroSection>
-        </div>
-
-        <PinkSection header={'Our Slogan/why us'} paragraph={`We ensure that you'll embark on a perfectly planned, safe vacation
-        at a price you can afford.`}></PinkSection>
-        <PracticalAreasGeneral></PracticalAreasGeneral>
-        <LawyersGeneral></LawyersGeneral>
-        <TestimonialSection></TestimonialSection>
-        <MapSection></MapSection>
-     
+      <HomeHero />
+      <PracticalAreasGeneral />
+      <HowItWorks />
+      <WhyUs />
+      <LawyersGeneral />
+      <CommonQuestions />
+      <LatestArticles />
+      <FinalCta />
     </>
   );
 }

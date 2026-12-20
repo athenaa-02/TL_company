@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import AboutTl from "../../components/layout/AboutTl";
 import AboutTlBox from "../../components/layout/AboutTlBox";
 import LawyersBioCard from "../../components/lawyers/LawyersBioCard";
@@ -6,6 +7,8 @@ import QuoteSection from "../../components/layout/QuoteSection";
 import MapSection from "../../components/common/MapSection";
 
 function About() {
+  const { t } = useTranslation();
+
   return (
     <>
       <div className="relative overflow-visible">
@@ -18,7 +21,10 @@ function About() {
           <LawyersBioCard />
         </div>
         <ValuesBar></ValuesBar>
-        <QuoteSection></QuoteSection>
+        <QuoteSection
+          quote={t("quotes.about.text")}
+          author={t("quotes.about.author")}
+        />
         <MapSection></MapSection>
       </div>
     </>

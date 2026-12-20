@@ -5,7 +5,8 @@
     "practiceAreas": "Practice Areas",
     "blog": "Blog",
     "contact": "Contact",
-    "menu": "Menu"
+    "menu": "Menu",
+    "faq": "Common questions"
   },
   "header": {
     "legalCounsel": "Legal counsel",
@@ -51,5 +52,144 @@
         "hint": "Wills, inheritance, estate planning"
       }
     }
+  },
+  "company": {
+    "address": "55 Tsereteli Avenue, Tbilisi",
+    "hours": "Monday to Friday, 10:00–18:00",
+    "offer": {
+      "title": "Request a Free Case Review",
+      "subtitle": "No Cost, No Obligation"
+    }
+  },
+  "footer": {
+    "text": "Clear, considered legal guidance for the matters that shape your life and business.",
+    "explore": "Explore",
+    "getInTouch": "Get in touch",
+    "rights": "All rights reserved.",
+    "tagline": "Legal counsel with clarity."
+  },
+  "quotes": {
+    "about": {
+      "text": "Justice is the constant and perpetual will to give each person their due.",
+      "author": "Ulpian, Roman jurist"
+    },
+    "practiceAreas": {
+      "text": "We are all servants of the laws, so that we may be free.",
+      "author": "Cicero, Roman lawyer and statesman"
+    }
+  },
+  "home": {
+    "areasText": "Experienced legal guidance for the matters that affect you, your family, and your business.",
+    "lawyerNames": {
+      "giorgi": "Giorgi Bzhalava",
+      "ketevan": "Ketevan Chalaghashvili"
+    },
+    "hero": {
+      "eyebrow": "Law firm in Tbilisi, since {{year}}",
+      "headline": [
+        "Clarity when",
+        "your next move",
+        "matters."
+      ],
+      "text": "We explain where you stand, what your options are, and what we would do next. Then we stand beside you while it happens.",
+      "cta": "Book a consultation",
+      "free": "The first case review is free.",
+      "lawyersTitle": "Counsel built around your priorities",
+      "role": "Lawyer",
+      "facts": {
+        "founded": "The year we opened",
+        "areas": "Practice areas",
+        "lawyers": "Lawyers who know your case",
+        "addressValue": "Tsereteli 55",
+        "address": "Our office in Tbilisi"
+      }
+    },
+    "how": {
+      "title": "How it works",
+      "text": "Four steps from your first call to a result. You know what happens next at every one of them.",
+      "faqLink": "Read the common questions",
+      "steps": [
+        {
+          "title": "You call or write",
+          "text": "Tell us briefly what happened. We say straight away whether we can help."
+        },
+        {
+          "title": "We meet for a free case review",
+          "text": "We go through your documents together and answer your questions."
+        },
+        {
+          "title": "You get a plan and a price",
+          "text": "We set out your options, the likely timing and the cost before any work begins."
+        },
+        {
+          "title": "We represent you",
+          "text": "We handle the documents, the negotiations and the court, and keep you informed."
+        }
+      ]
+    },
+    "why": {
+      "title": "Why clients choose us",
+      "reasons": [
+        {
+          "title": "Plain language",
+          "text": "We explain the law in words you can use to make a decision."
+        },
+        {
+          "title": "Your lawyer, not a call centre",
+          "text": "You speak directly to the lawyer who is handling your case."
+        },
+        {
+          "title": "A price agreed in advance",
+          "text": "You know the cost before we start, so the bill holds no surprises."
+        },
+        {
+          "title": "Honest advice",
+          "text": "If going to court is not worth it, we tell you and look for a better way."
+        }
+      ]
+    },
+    "lawyers": {
+      "title": "Meet your lawyers",
+      "profile": "View profile"
+    },
+    "articles": {
+      "title": "Latest articles",
+      "all": "All articles"
+    },
+    "final": {
+      "title": "Tell us what happened",
+      "text": "The first case review is free and commits you to nothing. Call us, or come to our office.",
+      "cta": "Book a free case review"
+    }
+  },
+  "faq": {
+    "title": "Common questions",
+    "text": "What people usually ask before their first meeting with us.",
+    "items": [
+      {
+        "question": "How much does a lawyer cost?",
+        "answer": "It depends on how complex the matter is and how much work it needs. After the first case review we give you a price, and we start only once you have agreed to it."
+      },
+      {
+        "question": "Is the first meeting really free?",
+        "answer": "Yes. The first case review costs nothing, and you are not obliged to continue with us afterwards."
+      },
+      {
+        "question": "What happens at the first meeting?",
+        "answer": "You tell us about your situation and we look at your documents. We then explain your options and suggest a next step."
+      },
+      {
+        "question": "Which documents should I bring?",
+        "answer": "Bring your ID and everything connected to the matter: contracts, letters, court papers, and extracts from the public registry. If something is missing, come anyway and we will tell you how to get it."
+      },
+      {
+        "question": "Is what I tell you confidential?",
+        "answer": "Yes. Lawyers are bound by professional secrecy, so what you tell us stays between us."
+      },
+      {
+        "question": "How long will my case take?",
+        "answer": "Reviewing a contract can take a few days, while a court case can take months or longer. We give you a realistic estimate once we know the details."
+      }
+    ]
   }
 }

@@ -2,6 +2,7 @@
 @config "../../tailwind.config.js";
 
 body {
+  background: #fff;
   font-family: var(--font-poppins);
 }
 
@@ -108,6 +109,31 @@ body {
   .hero-box--waiting {
     animation: none;
     opacity: 0;
+  }
+}
+
+/* Home first screen */
+@keyframes home-hero-line {
+  from {
+    transform: translateY(115%);
+  }
+}
+
+@keyframes home-hero-rule {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-hero-line {
+    animation: home-hero-line 900ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+
+  .home-hero-rule {
+    transform-origin: top;
+    animation: home-hero-rule 2400ms cubic-bezier(0.65, 0, 0.35, 1) 400ms
+      backwards;
   }
 }
 

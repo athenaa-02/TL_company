@@ -1,6 +1,5 @@
 import PracticeAreasPaper from "./PracticeAreasPaper";
 import Columns from "../common/Columns";
-import FreeRequestOffer from "../common/FreeRequestOffer";
 function PracticalAreasGeneral() {
   return (
     <>
@@ -12,8 +11,6 @@ function PracticalAreasGeneral() {
         aria-label="Practice areas"
       >
         <PracticeAreasPaper></PracticeAreasPaper>
-
-       <FreeRequestOffer></FreeRequestOffer>
       </section>
     </>
   );

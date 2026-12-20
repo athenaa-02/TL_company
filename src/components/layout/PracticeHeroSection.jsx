@@ -66,7 +66,7 @@ function PracticeHeroSection() {
                     alt=""
                     width="400"
                     height="400"
-                    className="h-14 w-14 shrink-0 object-contain transition-transform duration-500 group-hover:scale-110 sm:h-20 sm:w-20"
+                    className="h-14 w-14 shrink-0 object-contain transition-transform duration-500 group-hover:scale-110 md:h-20 md:w-20"
                   />
                   <span className="min-w-0 flex-1">
                     <span className="block font-montserrat text-sm font-semibold leading-6 sm:text-base transition-colors duration-300 group-hover:text-primary-red">
