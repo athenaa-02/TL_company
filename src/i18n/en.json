@@ -191,5 +191,26 @@
         "answer": "Reviewing a contract can take a few days, while a court case can take months or longer. We give you a realistic estimate once we know the details."
       }
     ]
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "TL Company · Tbilisi",
+      "title": "Contact us",
+      "text": "Tell us about your situation. The first case review is free and commits you to nothing."
+    },
+    "details": {
+      "title": "Contact details",
+      "text": "Choose whichever way suits you best. We reply on the same working day.",
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "hours": "Opening hours",
+      "follow": "Follow us"
+    },
+    "visit": {
+      "title": "How to find us",
+      "text": "Our office is on Tsereteli Avenue. Call ahead so that your lawyer is there to meet you.",
+      "directions": "Get directions"
+    }
   }
 }

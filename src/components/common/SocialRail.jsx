@@ -1,18 +1,6 @@
 import { useEffect, useState } from "react";
+import { socialLinks } from "../../data/social";
 
-const socialLinks = [
-  {
-    name: "Facebook",
-    label: "f",
-    href: "https://www.facebook.com/profile.php?id=100079176007174",
-  },
-  { name: "LinkedIn", label: "in", href: "https://www.linkedin.com/" },
-  {
-    name: "Instagram",
-    label: "i",
-    href: "https://www.instagram.com/tielawyerscompany/",
-  },
-];
 
 const RAIL_HEIGHT = 134;
 const SCROLL_THRESHOLD = 500;

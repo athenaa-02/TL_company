@@ -6,4 +6,7 @@ export const company = {
   phoneHref: "tel:+995555000000",
   email: "hello@tlcompany.com",
   foundedIn: 2019,
+  // opens Google Maps with a route to the office
+  directionsHref:
+    "https://www.google.com/maps/dir/?api=1&destination=41.730255,44.786958",
 };
