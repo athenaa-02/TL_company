@@ -1,9 +1,11 @@
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import Navigation from "../navbar/Navigation";
 
 
 function Header() {
+  const { t } = useTranslation();
   const [isVisible, setIsVisible] = useState(true);
   const lastScrollY = useRef(0);
   const scrollDelta = useRef(0);
@@ -59,7 +61,7 @@ function Header() {
                 <span className="gold-text">TL</span>Company
               </span>
               <span className="mt-1 block text-[9px] font-medium uppercase tracking-[0.22em] text-fwhite/65">
-                Legal counsel
+                {t("header.legalCounsel")}
               </span>
             </span>
           </Link>
@@ -69,7 +71,7 @@ function Header() {
               to="/contact"
               className="hidden items-center gap-2 border-l border-fwhite/20 pl-5 text-xs font-semibold uppercase tracking-[0.16em] text-light-yellow transition-colors duration-300 hover:text-basic xl:flex"
             >
-              Start a conversation
+              {t("header.startConversation")}
               <span aria-hidden="true" className="text-base leading-none">
                 ↗
               </span>
